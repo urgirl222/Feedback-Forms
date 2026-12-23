@@ -13,7 +13,7 @@
     "questions": [
       {
         "key": "time_on_cluster",
-        "label": "How long have you been playing on Lusty Looters",
+        "label": "How long have you been playing on Lusty Looters?",
         "type": "select",
         "required": true,
         "maxLength": 180,
