@@ -229,5 +229,130 @@
       "extra": "",
       "color": "#2582ee"
     }
+  },
+  {
+    "id": "player_experience_check_in",
+    "title": "Lusty Looters Player Experience",
+    "description": "How has playing on Lusty Looters been for you lately? Tell us what’s worth keeping and what we should fix first. If you haven’t played recently, answer based on your last few sessions. Responses aren’t posted publicly. You’ll need to sign in with Discord and link your ARK account. One response per player.",
+    "reward": 0,
+    "enabled": true,
+    "repeatDays": 0,
+    "allowedDiscordIds": [],
+    "publicSubmission": false,
+    "allowRepeatSubmissions": false,
+    "permanent": false,
+    "questions": [
+      {
+        "key": "recent_play",
+        "label": "When did you last play on Lusty Looters?",
+        "type": "select",
+        "required": true,
+        "maxLength": 180,
+        "options": [
+          "In the past week",
+          "1 to 4 weeks ago",
+          "More than a month ago",
+          "I joined but haven’t really played yet"
+        ]
+      },
+      {
+        "key": "main_map",
+        "label": "Which map do you play on most?",
+        "type": "textarea",
+        "required": false,
+        "maxLength": 180,
+        "options": []
+      },
+      {
+        "key": "gameplay_experience",
+        "label": "How have your last few sessions been overall?",
+        "type": "select",
+        "required": true,
+        "maxLength": 180,
+        "options": [
+          "Very poor",
+          "Poor",
+          "Okay",
+          "Good",
+          "Excellent",
+          "I haven’t played enough to say"
+        ]
+      },
+      {
+        "key": "getting_started",
+        "label": "How easy was it to get started or get back into the cluster?",
+        "type": "select",
+        "required": true,
+        "maxLength": 180,
+        "options": [
+          "Very difficult",
+          "Somewhat difficult",
+          "Neither easy nor difficult",
+          "Mostly easy",
+          "Very easy",
+          "Not applicable"
+        ]
+      },
+      {
+        "key": "biggest_friction",
+        "label": "What’s getting in the way of enjoying your time here most?",
+        "type": "select",
+        "required": true,
+        "maxLength": 180,
+        "options": [
+          "Lag, crashes or disconnects",
+          "Travel between maps or transfer restrictions",
+          "Rates, breeding or progression",
+          "Mods or in-game features",
+          "Gold Nuggets, the shop or delivery",
+          "Finding people to play with",
+          "Rules or getting help from staff",
+          "Nothing in particular",
+          "Something else"
+        ]
+      },
+      {
+        "key": "intent_to_return",
+        "label": "Do you see yourself playing here over the next few weeks?",
+        "type": "select",
+        "required": true,
+        "maxLength": 180,
+        "options": [
+          "Definitely",
+          "Probably",
+          "Not sure yet",
+          "Probably not",
+          "No"
+        ]
+      },
+      {
+        "key": "keep",
+        "label": "What’s one thing you’d want us to keep as it is?",
+        "type": "textarea",
+        "required": false,
+        "maxLength": 1000,
+        "options": []
+      },
+      {
+        "key": "fix_first",
+        "label": "What’s the first thing you’d change? If it’s an issue, tell us the map and what happened so we can look into it.",
+        "type": "textarea",
+        "required": false,
+        "maxLength": 1500,
+        "options": []
+      }
+    ],
+    "rconReward": {
+      "label": "",
+      "commands": []
+    },
+    "overseerEmbed": {
+      "enabled": true,
+      "title": "Thanks for the feedback, {{playerName}}",
+      "message": "We’ve saved your answers to **{{formTitle}}**. Thanks for letting us know what’s working and what needs attention.",
+      "reviewMessage": "",
+      "extra": "",
+      "color": "#2582ee"
+    }
   }
 ]
